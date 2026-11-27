@@ -1,0 +1,837 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080b12">
+    <meta name="description" content="DupeClient — project information, screenshots, and Android download.">
+    <title>DupeClient — Home</title>
+
+    <style>
+        @font-face {
+            font-family: "DupeClient";
+            src: url("./assets/fonts/normal.ttf") format("truetype");
+            font-style: normal;
+            font-weight: 400;
+            font-display: swap;
+        }
+
+        @font-face {
+            font-family: "DupeClient";
+            src: url("./assets/fonts/bold.ttf") format("truetype");
+            font-style: normal;
+            font-weight: 700;
+            font-display: swap;
+        }
+
+        :root {
+            color-scheme: dark;
+            --bg: #080b12;
+            --surface: #0d1320;
+            --border: #202d42;
+            --text: #f4f7fb;
+            --muted: #9aa8bd;
+            --blue: #3b82f6;
+            --blue-light: #60a5fa;
+            --radius: 18px;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 90px;
+        }
+
+        body {
+            margin: 0;
+            background:
+                radial-gradient(ellipse at 50% -15%, #17315a 0, transparent 45%),
+                var(--bg);
+            color: var(--text);
+            font-family: "DupeClient", Arial, Helvetica, sans-serif;
+            line-height: 1.6;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        img {
+            display: block;
+            max-width: 100%;
+        }
+
+        button {
+            font: inherit;
+        }
+
+        .container {
+            width: min(1120px, calc(100% - 40px));
+            margin: 0 auto;
+        }
+
+        .navbar {
+            position: sticky;
+            top: 0;
+            z-index: 10;
+            background: rgba(8, 11, 18, 0.88);
+            border-bottom: 1px solid rgba(32, 45, 66, 0.8);
+            backdrop-filter: blur(14px);
+        }
+
+        .nav-content {
+            min-height: 72px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 24px;
+        }
+
+        .brand {
+            display: inline-flex;
+            align-items: center;
+        }
+
+        .brand-logo {
+            width: 44px;
+            height: 44px;
+            object-fit: contain;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 24px;
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        .nav-links a:hover {
+            color: var(--text);
+        }
+
+        .language-switch {
+            display: inline-flex;
+            gap: 3px;
+            padding: 4px;
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            background: var(--surface);
+        }
+
+        .language-switch button {
+            padding: 6px 9px;
+            border: 0;
+            border-radius: 6px;
+            background: transparent;
+            color: var(--muted);
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 700;
+        }
+
+        .language-switch button.active {
+            background: #1d4ed8;
+            color: white;
+        }
+
+        .nav-download {
+            padding: 9px 13px;
+            border: 1px solid #315da3;
+            border-radius: 10px;
+            color: #dbeafe !important;
+            background: rgba(37, 99, 235, 0.15);
+        }
+
+        .hero {
+            padding: 105px 0 82px;
+            text-align: center;
+        }
+
+        .hero-logo {
+            width: 104px;
+            height: 104px;
+            margin: 0 auto 24px;
+            object-fit: contain;
+            filter: drop-shadow(0 12px 32px rgba(59, 130, 246, 0.2));
+        }
+
+        .eyebrow {
+            display: inline-block;
+            padding: 7px 12px;
+            border: 1px solid var(--border);
+            border-radius: 999px;
+            background: rgba(18, 28, 45, 0.75);
+            color: #bfdbfe;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+        }
+
+        h1 {
+            max-width: 850px;
+            margin: 22px auto 18px;
+            font-size: clamp(44px, 8vw, 78px);
+            line-height: 1.04;
+            letter-spacing: -0.055em;
+        }
+
+        .gradient-text {
+            color: var(--blue-light);
+            background: linear-gradient(90deg, #60a5fa, #93c5fd, #3b82f6);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero-description {
+            max-width: 650px;
+            margin: 0 auto;
+            color: var(--muted);
+            font-size: 17px;
+        }
+
+        .hero-actions {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 30px;
+        }
+
+        .button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            min-height: 48px;
+            padding: 0 20px;
+            border: 1px solid transparent;
+            border-radius: 12px;
+            font-size: 14px;
+            font-weight: 700;
+            transition: transform 160ms ease, border-color 160ms ease,
+                        background 160ms ease;
+        }
+
+        .button:hover {
+            transform: translateY(-2px);
+        }
+
+        .button-primary {
+            background: var(--blue);
+            color: white;
+            box-shadow: 0 8px 28px rgba(37, 99, 235, 0.22);
+        }
+
+        .button-primary:hover {
+            background: #2563eb;
+        }
+
+        .button-secondary {
+            border-color: var(--border);
+            background: rgba(18, 28, 45, 0.75);
+            color: var(--text);
+        }
+
+        .button-secondary:hover {
+            border-color: #3b82f6;
+        }
+
+        .hero-note {
+            margin-top: 15px;
+            color: #738198;
+            font-size: 12px;
+        }
+
+        .preview-wrap {
+            width: min(920px, 100%);
+            margin: 58px auto 0;
+            padding: 10px;
+            border: 1px solid #253754;
+            border-radius: 20px;
+            background: rgba(13, 19, 32, 0.8);
+            box-shadow: 0 25px 90px rgba(0, 0, 0, 0.35);
+        }
+
+        .preview-image {
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            object-fit: cover;
+            border-radius: 12px;
+            background: #111827;
+        }
+
+        .section {
+            padding: 76px 0;
+        }
+
+        .section-heading {
+            max-width: 700px;
+            margin: 0 auto 38px;
+            text-align: center;
+        }
+
+        .section-heading h2 {
+            margin: 0 0 12px;
+            font-size: clamp(28px, 4vw, 42px);
+            letter-spacing: -0.035em;
+        }
+
+        .section-heading p {
+            margin: 0;
+            color: var(--muted);
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 16px;
+        }
+
+        .feature-card {
+            padding: 24px;
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            background: linear-gradient(160deg, #101827, #0b111c);
+        }
+
+        .feature-number {
+            display: grid;
+            place-items: center;
+            width: 42px;
+            height: 42px;
+            margin-bottom: 18px;
+            border: 1px solid #29466f;
+            border-radius: 12px;
+            background: #12233d;
+            color: #93c5fd;
+            font-size: 14px;
+            font-weight: 800;
+        }
+
+        .feature-card h3 {
+            margin: 0 0 8px;
+            font-size: 17px;
+        }
+
+        .feature-card p {
+            margin: 0;
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 18px;
+        }
+
+        .gallery-item {
+            overflow: hidden;
+            margin: 0;
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            background: var(--surface);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            aspect-ratio: 16 / 10;
+            object-fit: cover;
+            background: #111827;
+        }
+
+        .gallery-caption {
+            padding: 14px 17px;
+            color: var(--muted);
+            font-size: 13px;
+        }
+
+        .faq-list {
+            max-width: 800px;
+            margin: 0 auto;
+            display: grid;
+            gap: 12px;
+        }
+
+        .faq-item {
+            padding: 20px 22px;
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            background: var(--surface);
+        }
+
+        .faq-item h3 {
+            margin: 0 0 7px;
+            font-size: 16px;
+        }
+
+        .faq-item p {
+            margin: 0;
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        .download-panel {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 28px;
+            padding: 34px;
+            border: 1px solid #29466f;
+            border-radius: 22px;
+            background:
+                radial-gradient(ellipse at 100% 0%, rgba(37, 99, 235, 0.18), transparent 50%),
+                var(--surface);
+        }
+
+        .download-panel h2 {
+            margin: 0 0 8px;
+            font-size: clamp(25px, 4vw, 34px);
+            letter-spacing: -0.03em;
+        }
+
+        .download-panel p {
+            max-width: 580px;
+            margin: 0;
+            color: var(--muted);
+        }
+
+        .download-panel .button {
+            flex-shrink: 0;
+        }
+
+        .footer {
+            padding: 28px 0;
+            border-top: 1px solid var(--border);
+            color: #718096;
+            font-size: 12px;
+        }
+
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .footer a {
+            color: #a9b8cc;
+        }
+
+        .footer a:hover {
+            color: white;
+        }
+
+        @media (max-width: 760px) {
+            .hero {
+                padding: 76px 0 55px;
+            }
+
+            .feature-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .download-panel {
+                align-items: flex-start;
+                flex-direction: column;
+                padding: 25px;
+            }
+
+            .download-panel .button {
+                width: 100%;
+            }
+        }
+
+        @media (max-width: 560px) {
+            .container {
+                width: min(100% - 28px, 1120px);
+            }
+
+            .nav-content {
+                min-height: 64px;
+                gap: 10px;
+            }
+
+            .brand-logo {
+                width: 36px;
+                height: 36px;
+            }
+
+            .nav-links {
+                gap: 8px;
+            }
+
+            .nav-links a:not(.nav-download) {
+                display: none;
+            }
+
+            .nav-download {
+                padding: 8px 10px;
+                font-size: 12px;
+            }
+
+            .hero-description {
+                font-size: 15px;
+            }
+
+            .preview-wrap {
+                margin-top: 38px;
+                padding: 6px;
+            }
+
+            .section {
+                padding: 55px 0;
+            }
+
+            .gallery {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-actions .button {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="container nav-content">
+            <a class="brand" href="#home" aria-label="DupeClient home">
+                <img class="brand-logo" src="./assets/logo.png" alt="Dupe">
+            </a>
+
+            <nav class="nav-links" aria-label="Main navigation">
+                <a href="#about" data-i18n="navAbout">About</a>
+                <a href="#screenshots" data-i18n="navScreenshots">Screenshots</a>
+
+                <div class="language-switch" aria-label="Language">
+                    <button type="button" data-language="es" aria-pressed="false">ES</button>
+                    <button type="button" class="active" data-language="en" aria-pressed="true">EN</button>
+                </div>
+
+                <a class="nav-download" href="#download" data-i18n="navDownload">Download</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="container">
+                <img class="hero-logo" src="./assets/logo.png" alt="DupeClient logo">
+
+                <div class="eyebrow" data-i18n="heroEyebrow">A Minecraft client project</div>
+
+                <h1>
+                    DupeClient<br>
+                    <span class="gradient-text" data-i18n="heroTitle">Made for Android</span>
+                </h1>
+
+                <p class="hero-description" data-i18n="heroDescription">
+                    Explore the project, view screenshots, and download the available
+                    Android release from the official GitHub repository.
+                </p>
+
+                <div class="hero-actions">
+                    <a
+                        class="button button-primary"
+                        href="https://github.com/Azul991354/DupeClientApp/releases/download/0.0.1/DupeClient_v0.0.1_armUniversal.apk"
+                    >
+                        <span data-i18n="downloadApp">Download app</span>
+                        <span aria-hidden="true">↓</span>
+                    </a>
+
+                    <a
+                        class="button button-secondary"
+                        href="https://github.com/Azul991354/DupeClientApp"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        data-i18n="viewGithub"
+                    >View on GitHub</a>
+                </div>
+
+                <p class="hero-note" data-i18n="versionNote">
+                    Android · Universal APK · Version 0.0.1
+                </p>
+
+                <div class="preview-wrap">
+                    <img
+                        class="preview-image"
+                        src="./assets/dupeclient-preview.png"
+                        alt="DupeClient app preview"
+                        data-i18n-alt="previewAlt"
+                    >
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="about">
+            <div class="container">
+                <div class="section-heading">
+                    <h2 data-i18n="aboutTitle">About the project</h2>
+                    <p data-i18n="aboutDescription">
+                        Find project information, release details, and screenshots in one place.
+                    </p>
+                </div>
+
+                <div class="feature-grid">
+                    <article class="feature-card">
+                        <div class="feature-number">01</div>
+                        <h3 data-i18n="feature1Title">Android app</h3>
+                        <p data-i18n="feature1Text">
+                            Get the APK from the release page and check the listed requirements before installing.
+                        </p>
+                    </article>
+
+                    <article class="feature-card">
+                        <div class="feature-number">02</div>
+                        <h3 data-i18n="feature2Title">Project updates</h3>
+                        <p data-i18n="feature2Text">
+                            Visit the GitHub repository to review project information and published releases.
+                        </p>
+                    </article>
+
+                    <article class="feature-card">
+                        <div class="feature-number">03</div>
+                        <h3 data-i18n="feature3Title">Release information</h3>
+                        <p data-i18n="feature3Text">
+                            This page links to version 0.0.1. Check the release notes for details about that version.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="screenshots">
+            <div class="container">
+                <div class="section-heading">
+                    <h2 data-i18n="screenshotsTitle">Screenshots</h2>
+                    <p data-i18n="screenshotsDescription">
+                        A look at the app.
+                    </p>
+                </div>
+
+                <div class="gallery">
+                    <figure class="gallery-item">
+                        <img
+                            src="./assets/screenshot-1.png"
+                            alt="DupeClient screenshot"
+                            loading="lazy"
+                            data-i18n-alt="screenshot1Alt"
+                        >
+                        <figcaption class="gallery-caption" data-i18n="screenshot1Caption">
+                            App interface
+                        </figcaption>
+                    </figure>
+
+                    <figure class="gallery-item">
+                        <img
+                            src="./assets/screenshot-2.png"
+                            alt="Another DupeClient screenshot"
+                            loading="lazy"
+                            data-i18n-alt="screenshot2Alt"
+                        >
+                        <figcaption class="gallery-caption" data-i18n="screenshot2Caption">
+                            Another app view
+                        </figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="faq">
+            <div class="container">
+                <div class="section-heading">
+                    <h2 data-i18n="faqTitle">Frequently asked questions</h2>
+                    <p data-i18n="faqDescription">A few quick details about the download.</p>
+                </div>
+
+                <div class="faq-list">
+                    <article class="faq-item">
+                        <h3 data-i18n="faq1Title">Where can I download DupeClient?</h3>
+                        <p data-i18n="faq1Text">
+                            Use the download buttons on this page to open the APK release hosted on GitHub.
+                        </p>
+                    </article>
+
+                    <article class="faq-item">
+                        <h3 data-i18n="faq2Title">Where can I find updates?</h3>
+                        <p data-i18n="faq2Text">
+                            Check the project's GitHub repository and its releases for published updates.
+                        </p>
+                    </article>
+
+                    <article class="faq-item">
+                        <h3 data-i18n="faq3Title">Which version does this page link to?</h3>
+                        <p data-i18n="faq3Text">
+                            The download link currently points to version 0.0.1.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="download">
+            <div class="container">
+                <div class="download-panel">
+                    <div>
+                        <h2 data-i18n="downloadTitle">Get DupeClient</h2>
+                        <p data-i18n="downloadDescription">
+                            Download the APK from the GitHub release. Confirm that the file and version are correct before installing.
+                        </p>
+                    </div>
+
+                    <a
+                        class="button button-primary"
+                        href="https://github.com/Azul991354/DupeClientApp/releases/download/0.0.1/DupeClient_v0.0.1_armUniversal.apk"
+                    >
+                        <span data-i18n="downloadApk">Download APK</span>
+                        <span aria-hidden="true">↓</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <span data-i18n="footerText">DupeClient · Independent project</span>
+            <a
+                href="https://github.com/Azul991354/DupeClientApp"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-i18n="footerGithub"
+            >GitHub repository</a>
+        </div>
+    </footer>
+
+    <script>
+        const translations = {
+            en: {
+                navAbout: "About",
+                navScreenshots: "Screenshots",
+                navDownload: "Download",
+                heroEyebrow: "A Minecraft client project",
+                heroTitle: "Made for Android",
+                heroDescription: "Explore the project, view screenshots, and download the available Android release from the official GitHub repository.",
+                downloadApp: "Download app",
+                viewGithub: "View on GitHub",
+                versionNote: "Android · Universal APK · Version 0.0.1",
+                previewAlt: "DupeClient app preview",
+                aboutTitle: "About the project",
+                aboutDescription: "Find project information, release details, and screenshots in one place.",
+                feature1Title: "Android app",
+                feature1Text: "Get the APK from the release page and check the listed requirements before installing.",
+                feature2Title: "Project updates",
+                feature2Text: "Visit the GitHub repository to review project information and published releases.",
+                feature3Title: "Release information",
+                feature3Text: "This page links to version 0.0.1. Check the release notes for details about that version.",
+                screenshotsTitle: "Screenshots",
+                screenshotsDescription: "A look at the app.",
+                screenshot1Alt: "DupeClient screenshot",
+                screenshot1Caption: "App interface",
+                screenshot2Alt: "Another DupeClient screenshot",
+                screenshot2Caption: "Another app view",
+                faqTitle: "Frequently asked questions",
+                faqDescription: "A few quick details about the download.",
+                faq1Title: "Where can I download DupeClient?",
+                faq1Text: "Use the download buttons on this page to open the APK release hosted on GitHub.",
+                faq2Title: "Where can I find updates?",
+                faq2Text: "Check the project's GitHub repository and its releases for published updates.",
+                faq3Title: "Which version does this page link to?",
+                faq3Text: "The download link currently points to version 0.0.1.",
+                downloadTitle: "Get DupeClient",
+                downloadDescription: "Download the APK from the GitHub release. Confirm that the file and version are correct before installing.",
+                downloadApk: "Download APK",
+                footerText: "DupeClient · Independent project",
+                footerGithub: "GitHub repository"
+            },
+            es: {
+                navAbout: "Información",
+                navScreenshots: "Capturas",
+                navDownload: "Descargar",
+                heroEyebrow: "Un proyecto de cliente para Minecraft",
+                heroTitle: "Hecho para Android",
+                heroDescription: "Explora el proyecto, mira capturas y descarga la versión disponible para Android desde el repositorio oficial de GitHub.",
+                downloadApp: "Descargar app",
+                viewGithub: "Ver en GitHub",
+                versionNote: "Android · APK universal · Versión 0.0.1",
+                previewAlt: "Vista previa de DupeClient",
+                aboutTitle: "Acerca del proyecto",
+                aboutDescription: "Encuentra información del proyecto, detalles de la versión y capturas en un solo lugar.",
+                feature1Title: "Aplicación Android",
+                feature1Text: "Obtén el APK desde la página de versiones y revisa los requisitos antes de instalarlo.",
+                feature2Title: "Actualizaciones",
+                feature2Text: "Visita el repositorio de GitHub para consultar información del proyecto y sus versiones publicadas.",
+                feature3Title: "Información de la versión",
+                feature3Text: "Esta página enlaza a la versión 0.0.1. Consulta sus notas para conocer los detalles.",
+                screenshotsTitle: "Capturas de pantalla",
+                screenshotsDescription: "Una vista de la aplicación.",
+                screenshot1Alt: "Captura de DupeClient",
+                screenshot1Caption: "Interfaz de la aplicación",
+                screenshot2Alt: "Otra captura de DupeClient",
+                screenshot2Caption: "Otra vista de la aplicación",
+                faqTitle: "Preguntas frecuentes",
+                faqDescription: "Algunos detalles rápidos sobre la descarga.",
+                faq1Title: "¿Dónde puedo descargar DupeClient?",
+                faq1Text: "Usa los botones de descarga de esta página para abrir la versión APK alojada en GitHub.",
+                faq2Title: "¿Dónde puedo encontrar actualizaciones?",
+                faq2Text: "Consulta el repositorio de GitHub y sus versiones publicadas.",
+                faq3Title: "¿A qué versión dirige esta página?",
+                faq3Text: "El enlace de descarga apunta actualmente a la versión 0.0.1.",
+                downloadTitle: "Obtén DupeClient",
+                downloadDescription: "Descarga el APK desde la versión de GitHub. Confirma que el archivo y la versión sean correctos antes de instalar.",
+                downloadApk: "Descargar APK",
+                footerText: "DupeClient · Proyecto independiente",
+                footerGithub: "Repositorio de GitHub"
+            }
+        };
+
+        function setLanguage(language) {
+            const selected = translations[language] ? language : "en";
+            document.documentElement.lang = selected;
+
+            document.querySelectorAll("[data-i18n]").forEach(element => {
+                const key = element.dataset.i18n;
+
+                if (translations[selected][key]) {
+                    element.textContent = translations[selected][key];
+                }
+            });
+
+            document.querySelectorAll("[data-i18n-alt]").forEach(element => {
+                const key = element.dataset.i18nAlt;
+
+                if (translations[selected][key]) {
+                    element.alt = translations[selected][key];
+                }
+            });
+
+            document.querySelectorAll("[data-language]").forEach(button => {
+                const active = button.dataset.language === selected;
+                button.classList.toggle("active", active);
+                button.setAttribute("aria-pressed", String(active));
+            });
+
+            document.title = selected === "es"
+                ? "DupeClient — Inicio"
+                : "DupeClient — Home";
+        }
+
+        document.querySelectorAll("[data-language]").forEach(button => {
+            button.addEventListener("click", () => {
+                setLanguage(button.dataset.language);
+            });
+        });
+
+        setLanguage("en");
+    </script>
+</body>
+  </html>
