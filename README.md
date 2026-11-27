@@ -36,10 +36,13 @@ Developer's Statement
 >
 > — Azul991354
 
+## Get latest version of DupeClient
+Get DupeClient here (wait please im going to get the direct download link)
+
 ## Disclaimer
 
 _**Thank you,**_ SketchX for providing Material3 and publishing this project in Github.
 
-_**DupeClient**_ is an independent project and is not affiliated with or endorsed by _Mojang Studios_ or _Microsoft._
+_DupeClient_ is an independent project and is not affiliated with or endorsed by _**Mojang Studios**_ or _**Microsoft**._
 
-Minecraft is a trademark of Microsoft Corporation. All rights to _**Minecraft**_ belong to their respective owners.
+_**Minecraft**_ is a trademark of Microsoft Corporation. All rights to _**Minecraft**_ belong to their respective owners.
