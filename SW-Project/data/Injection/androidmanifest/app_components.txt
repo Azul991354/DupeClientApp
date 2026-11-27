@@ -1,0 +1,31 @@
+<provider
+    android:name=".AutoLoadingProvider"
+    android:authorities="com.dupeclient.autoloading"
+    android:exported="false"
+    android:initOrder="100" />
+<service
+    android:name=".Loading"
+    android:exported="false"
+    android:foregroundServiceType="specialUse">
+    <property
+        android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+        android:value="Display loading indicator on screen" />
+</service>
+<service
+    android:name=".ClickGuiOverlayService"
+    android:exported="false"
+    android:stopWithTask="false"
+    android:foregroundServiceType="specialUse">
+    <property
+        android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+        android:value="Display floating user interface overlay" />
+</service>
+<service
+    android:name=".ClickGuiPanelService"
+    android:exported="false"
+    android:stopWithTask="false"
+    android:foregroundServiceType="specialUse">
+    <property
+        android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+        android:value="Display ClickGUI interface overlay" />
+</service>

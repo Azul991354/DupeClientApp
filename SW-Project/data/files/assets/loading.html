@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="only light">
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+html, body { width:100%; height:100%; overflow:hidden; background:transparent !important; }
+body { display:flex; align-items:center; justify-content:center; }
+svg { width:100%; height:100%; display:block; overflow:visible; }
+.element { opacity:0; transform-box:fill-box; transform-origin:center center; animation-duration:2.18s; animation-timing-function:linear; animation-iteration-count:infinite; animation-fill-mode:both; }
+.circle { animation-name:circleMotion; }
+.d { fill:url(#glyphGradient); animation-name:dMotion; }
+.square { animation-name:squareMotion; }
+.p { fill:url(#glyphGradient); animation-name:pMotion; }
+@keyframes circleMotion {
+  0% { opacity:1; transform:translate(53%,54.7%) scale(.203); fill:rgb(29,77,216); }
+  0.917% { opacity:1; transform:translate(52.68%,54.33%) rotate(0deg) scale(0.21 ); fill:rgb(29,80,216); }
+  1.835% { opacity:1; transform:translate(51.68%,53%) rotate(0deg) scale(0.22 ); fill:rgb(35,87,220); }
+  2.752% { opacity:1; transform:translate(49.66%,51%) rotate(0deg) scale(0.25 ); fill:rgb(39,91,220); }
+  3.670% { opacity:1; transform:translate(46.64%,48.17%) rotate(0deg) scale(0.28 ); fill:rgb(43,97,223); }
+  4.587% { opacity:1; transform:translate(43.29%,44.5%) rotate(0deg) scale(0.33 ); fill:rgb(48,102,226); }
+  5.505% { opacity:1; transform:translate(38.76%,39.67%) rotate(0deg) scale(0.39 ); fill:rgb(52,107,228); }
+  6.422% { opacity:1; transform:translate(33.89%,35%) rotate(0deg) scale(0.46 ); fill:rgb(57,112,229); }
+  7.339% { opacity:1; transform:translate(28.86%,29.33%) rotate(0deg) scale(0.53 ); fill:rgb(59,117,233); }
+  8.257% { opacity:1; transform:translate(23.15%,24%) rotate(0deg) scale(0.61 ); fill:rgb(62,121,233); }
+  9.174% { opacity:1; transform:translate(18.12%,18.67%) rotate(0deg) scale(0.68 ); fill:rgb(66,126,233); }
+  10.092% { opacity:1; transform:translate(13.09%,13.33%) rotate(0deg) scale(0.75 ); fill:rgb(69,129,236); }
+  11.009% { opacity:1; transform:translate(8.56%,8.67%) rotate(0deg) scale(0.82 ); fill:rgb(72,134,236); }
+  11.927% { opacity:1; transform:translate(4.7%,5%) rotate(0deg) scale(0.88 ); fill:rgb(75,137,239); }
+  12.844% { opacity:1; transform:translate(1.68%,1.67%) rotate(0deg) scale(0.93 ); fill:rgb(77,140,239); }
+  13.761% { opacity:1; transform:translate(-0.34%,-0.67%) rotate(0deg) scale(0.96 ); fill:rgb(81,144,241); }
+  14.679% { opacity:1; transform:translate(-1.68%,-2%) rotate(0deg) scale(0.99 ); fill:rgb(81,147,243); }
+  15.596% { opacity:1; transform:translate(-1.68%,-2%) rotate(0deg) scale(1.01 ); fill:rgb(86,150,244); }
+  16.514% { opacity:1; transform:translate(0%,0%) rotate(0deg) scale(1 ); fill:rgb(86,153,244); }
+  17.431% { opacity:1; transform:translate(4.7%,5%) rotate(0deg) scale(0.95 ); fill:rgb(88,155,246); }
+  18.349% { opacity:1; transform:translate(11.74%,12%) rotate(0deg) scale(0.84 ); fill:rgb(89,156,245); }
+  19.266% { opacity:1; transform:translate(20.13%,20.33%) rotate(0deg) scale(0.7 ); fill:rgb(91,158,247); }
+  20.183% { opacity:1; transform:translate(28.69%,29.33%) rotate(0deg) scale(0.55 ); fill:rgb(91,162,247); }
+  21.101% { opacity:1; transform:translate(37.25%,38.33%) rotate(0deg) scale(0.39 ); fill:rgb(94,162,248); }
+  22.018% { opacity:1; transform:translate(44.63%,45.83%) rotate(0deg) scale(0.25 ); fill:rgb(94,162,248); }
+  22.936% { opacity:1; transform:translate(49.66%,51%) rotate(0deg) scale(0.15 ); fill:rgb(95,163,249); }
+  23.853% { opacity:1; transform:translate(50.67%,54.83%) rotate(0deg) scale(0.12 ); fill:rgb(95,159,249); }
+  24.771% { opacity:0; }
+  100% { opacity:0; }
+}
+@keyframes dMotion {
+  23.853% { opacity:0; }
+  24.771% { opacity:1; transform:translate(-141.18%,109.48%) rotate(-61.68deg) scale(0.25 ); }
+  25.688% { opacity:1; transform:translate(-139.71%,108.05%) rotate(-59.83deg) scale(0.27 ); }
+  26.606% { opacity:1; transform:translate(-136.03%,105.75%) rotate(-54.93deg) scale(0.29 ); }
+  27.523% { opacity:1; transform:translate(-130.88%,101.15%) rotate(-51.33deg) scale(0.32 ); }
+  28.440% { opacity:1; transform:translate(-123.53%,96.26%) rotate(-48.81deg) scale(0.35 ); }
+  29.358% { opacity:1; transform:translate(-115.44%,89.66%) rotate(-44.17deg) scale(0.4 ); }
+  30.275% { opacity:1; transform:translate(-105.88%,82.18%) rotate(-42.36deg) scale(0.46 ); }
+  31.193% { opacity:1; transform:translate(-95.59%,74.14%) rotate(-38.87deg) scale(0.48 ); }
+  32.110% { opacity:1; transform:translate(-84.56%,66.09%) rotate(-34.83deg) scale(0.53 ); }
+  33.028% { opacity:1; transform:translate(-72.79%,56.9%) rotate(-31.94deg) scale(0.6 ); }
+  33.945% { opacity:1; transform:translate(-61.76%,47.7%) rotate(-28.42deg) scale(0.66 ); }
+  34.862% { opacity:1; transform:translate(-50%,39.66%) rotate(-25.41deg) scale(0.72 ); }
+  35.780% { opacity:1; transform:translate(-39.71%,31.03%) rotate(-22.66deg) scale(0.78 ); }
+  36.697% { opacity:1; transform:translate(-30.15%,23.56%) rotate(-18.97deg) scale(0.84 ); }
+  37.615% { opacity:1; transform:translate(-21.32%,16.67%) rotate(-16.16deg) scale(0.88 ); }
+  38.532% { opacity:1; transform:translate(-13.24%,10.92%) rotate(-12.81deg) scale(0.92 ); }
+  39.450% { opacity:1; transform:translate(-8.09%,5.75%) rotate(-9.58deg) scale(0.96 ); }
+  40.367% { opacity:1; transform:translate(-2.94%,2.3%) rotate(-6.4deg) scale(0.98 ); }
+  41.284% { opacity:1; transform:translate(0%,0%) rotate(-3.54deg) scale(0.99 ); }
+  42.202% { opacity:1; transform:translate(0%,0%) rotate(0deg) scale(1 ); }
+  43.119% { opacity:1; transform:translate(-4.41%,4.02%) rotate(3.09deg) scale(0.98 ); }
+  44.037% { opacity:1; transform:translate(-14.71%,11.49%) rotate(6.4deg) scale(0.93 ); }
+  44.954% { opacity:1; transform:translate(-29.41%,22.99%) rotate(9.85deg) scale(0.85 ); }
+  45.872% { opacity:1; transform:translate(-48.53%,36.21%) rotate(12.17deg) scale(0.75 ); }
+  46.789% { opacity:1; transform:translate(-69.12%,51.15%) rotate(15.82deg) scale(0.63 ); }
+  47.706% { opacity:1; transform:translate(-89.71%,66.67%) rotate(18.51deg) scale(0.52 ); }
+  48.624% { opacity:1; transform:translate(-108.09%,80.46%) rotate(21.56deg) scale(0.46 ); }
+  49.541% { opacity:1; transform:translate(-123.53%,92.53%) rotate(25.34deg) scale(0.36 ); }
+  50.459% { opacity:1; transform:translate(-133.82%,100.86%) rotate(28.4deg) scale(0.29 ); }
+  51.376% { opacity:0; }
+  100% { opacity:0; }
+}
+@keyframes squareMotion {
+  50.459% { opacity:0; }
+  51.376% { opacity:1; transform:translate(-72.31%,-64.37%) rotate(61.14deg) scale(0.25 ); fill:rgb(95,163,249); }
+  52.294% { opacity:1; transform:translate(-71.92%,-64.18%) rotate(53.01deg) scale(0.26 ); fill:rgb(94,162,248); }
+  53.211% { opacity:1; transform:translate(-70.38%,-62.26%) rotate(47.11deg) scale(0.27 ); fill:rgb(94,158,250); }
+  54.128% { opacity:1; transform:translate(-66.54%,-59.2%) rotate(42.71deg) scale(0.31 ); fill:rgb(91,153,248); }
+  55.046% { opacity:1; transform:translate(-61.54%,-54.6%) rotate(39.34deg) scale(0.36 ); fill:rgb(89,150,248); }
+  55.963% { opacity:1; transform:translate(-54.62%,-48.47%) rotate(34.58deg) scale(0.42 ); fill:rgb(87,145,246); }
+  56.881% { opacity:1; transform:translate(-46.92%,-41.57%) rotate(28.95deg) scale(0.5 ); fill:rgb(86,142,248); }
+  57.798% { opacity:1; transform:translate(-38.85%,-34.67%) rotate(24.27deg) scale(0.58 ); fill:rgb(85,138,247); }
+  58.716% { opacity:1; transform:translate(-30%,-26.63%) rotate(19.32deg) scale(0.67 ); fill:rgb(84,133,246); }
+  59.633% { opacity:1; transform:translate(-21.73%,-18.97%) rotate(14.55deg) scale(0.75 ); fill:rgb(81,129,248); }
+  60.550% { opacity:1; transform:translate(-13.46%,-12.07%) rotate(9.66deg) scale(0.84 ); fill:rgb(79,125,247); }
+  61.468% { opacity:1; transform:translate(-6.15%,-5.56%) rotate(4.83deg) scale(0.92 ); fill:rgb(78,121,246); }
+  62.385% { opacity:1; transform:translate(0%,0%) rotate(0deg) scale(1 ); fill:rgb(77,117,248); }
+  63.303% { opacity:1; transform:translate(4.62%,4.02%) rotate(-4.89deg) scale(1.07 ); fill:rgb(75,112,246); }
+  64.220% { opacity:1; transform:translate(6.92%,6.7%) rotate(-9.68deg) scale(1.12 ); fill:rgb(75,109,246); }
+  65.138% { opacity:1; transform:translate(5.77%,7.85%) rotate(-14.51deg) scale(1.15 ); fill:rgb(71,104,246); }
+  66.055% { opacity:1; transform:translate(3.46%,5.56%) rotate(-19.39deg) scale(1.17 ); fill:rgb(70,101,246); }
+  66.972% { opacity:1; transform:translate(-3.46%,-2.87%) rotate(-24.22deg) scale(1.18 ); fill:rgb(68,95,244); }
+  67.890% { opacity:1; transform:translate(-18.08%,-15.9%) rotate(-28.86deg) scale(1.09 ); fill:rgb(67,92,246); }
+  68.807% { opacity:1; transform:translate(-34.62%,-30.84%) rotate(-34.05deg) scale(0.89 ); fill:rgb(67,89,246); }
+  69.725% { opacity:1; transform:translate(-51.15%,-45.4%) rotate(-38.72deg) scale(0.64 ); fill:rgb(63,85,244); }
+  70.642% { opacity:1; transform:translate(-63.85%,-56.9%) rotate(-42.89deg) scale(0.41 ); fill:rgb(62,81,243); }
+  71.560% { opacity:1; transform:translate(-71.15%,-63.41%) rotate(-47.29deg) scale(0.27 ); fill:rgb(60,76,244); }
+  72.477% { opacity:1; transform:translate(-75.77%,-63.79%) rotate(-55.42deg) scale(0.1 ); fill:rgb(100,151,248); }
+  73.394% { opacity:0; }
+  100% { opacity:0; }
+}
+@keyframes pMotion {
+  72.477% { opacity:0; }
+  73.394% { opacity:1; transform:translate(179.69%,-124.72%) rotate(-56.38deg) scale(0.27 ); }
+  74.312% { opacity:1; transform:translate(174.22%,-121.07%) rotate(-51.67deg) scale(0.29 ); }
+  75.229% { opacity:1; transform:translate(165.62%,-115.73%) rotate(-47.31deg) scale(0.31 ); }
+  76.147% { opacity:1; transform:translate(155.47%,-109.55%) rotate(-45.98deg) scale(0.35 ); }
+  77.064% { opacity:1; transform:translate(142.97%,-101.12%) rotate(-41.23deg) scale(0.4 ); }
+  77.982% { opacity:1; transform:translate(128.91%,-91.57%) rotate(-39.43deg) scale(0.46 ); }
+  78.899% { opacity:1; transform:translate(113.28%,-82.02%) rotate(-34.66deg) scale(0.48 ); }
+  79.817% { opacity:1; transform:translate(96.88%,-71.35%) rotate(-32.26deg) scale(0.54 ); }
+  80.734% { opacity:1; transform:translate(81.25%,-60.11%) rotate(-29.07deg) scale(0.6 ); }
+  81.651% { opacity:1; transform:translate(66.41%,-49.44%) rotate(-25.91deg) scale(0.66 ); }
+  82.569% { opacity:1; transform:translate(50.78%,-39.33%) rotate(-22.79deg) scale(0.73 ); }
+  83.486% { opacity:1; transform:translate(38.28%,-29.78%) rotate(-19.21deg) scale(0.78 ); }
+  84.404% { opacity:1; transform:translate(25.78%,-21.35%) rotate(-16.23deg) scale(0.84 ); }
+  85.321% { opacity:1; transform:translate(15.62%,-13.48%) rotate(-12.71deg) scale(0.89 ); }
+  86.239% { opacity:1; transform:translate(7.81%,-7.87%) rotate(-9.5deg) scale(0.93 ); }
+  87.156% { opacity:1; transform:translate(2.34%,-3.37%) rotate(-6.84deg) scale(0.96 ); }
+  88.073% { opacity:1; transform:translate(0%,-0.56%) rotate(-3.51deg) scale(0.98 ); }
+  88.991% { opacity:1; transform:translate(0%,0%) rotate(0deg) scale(1 ); }
+  89.908% { opacity:1; transform:translate(3.91%,-1.69%) rotate(3.05deg) scale(1 ); }
+  90.826% { opacity:1; transform:translate(14.84%,-7.87%) rotate(6.85deg) scale(0.99 ); }
+  91.743% { opacity:1; transform:translate(30.47%,-19.1%) rotate(9.37deg) scale(0.93 ); }
+  92.661% { opacity:1; transform:translate(52.34%,-33.71%) rotate(12.93deg) scale(0.85 ); }
+  93.578% { opacity:1; transform:translate(76.17%,-50.56%) rotate(16.22deg) scale(0.75 ); }
+  94.495% { opacity:1; transform:translate(100%,-69.1%) rotate(18.99deg) scale(0.64 ); }
+  95.413% { opacity:1; transform:translate(124.22%,-87.08%) rotate(22.03deg) scale(0.52 ); }
+  96.330% { opacity:1; transform:translate(146.09%,-103.37%) rotate(25.06deg) scale(0.46 ); }
+  97.248% { opacity:1; transform:translate(164.84%,-116.29%) rotate(27.59deg) scale(0.36 ); }
+  98.165% { opacity:1; transform:translate(177.73%,-125.28%) rotate(30.63deg) scale(0.3 ); }
+  99.083% { opacity:1; transform:translate(185.16%,-130.34%) rotate(33.51deg) scale(0.26 ); }
+  100% { opacity:1; transform:translate(185.16%,-130.34%) rotate(33.51deg) scale(0.26); }
+}</style>
+</head>
+<body>
+<svg viewBox="0 0 720 720" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <linearGradient id="glyphGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#60A5FA"/>
+      <stop offset="42%" stop-color="#5683F8"/>
+      <stop offset="100%" stop-color="#4058F5"/>
+    </linearGradient>
+  </defs>
+  <path class="element circle" d="M192,46 L191,48 L176,48 L175,50 L168,50 L167,52 L162,52 L161,54 L156,54 L155,56 L150,56 L149,58 L144,58 L143,60 L140,60 L139,62 L136,62 L135,64 L132,64 L131,66 L128,66 L125,70 L122,70 L121,72 L116,74 L113,78 L108,80 L88,100 L86,105 L82,108 L82,110 L78,114 L78,117 L74,120 L74,123 L72,124 L72,127 L70,128 L70,131 L68,132 L68,135 L66,136 L66,139 L64,140 L64,145 L62,146 L62,151 L60,152 L60,159 L58,160 L58,167 L56,168 L56,181 L54,182 L54,209 L56,210 L56,223 L58,224 L58,231 L60,232 L60,239 L62,240 L62,245 L64,246 L64,251 L66,252 L66,255 L68,256 L68,259 L70,260 L70,263 L72,264 L72,267 L74,268 L74,271 L76,272 L78,277 L80,278 L80,281 L86,286 L86,289 L110,313 L113,313 L118,319 L121,319 L124,323 L127,323 L128,325 L131,325 L132,327 L135,327 L136,329 L139,329 L140,331 L143,331 L144,333 L147,333 L148,335 L153,335 L154,337 L159,337 L160,339 L167,339 L168,341 L175,341 L176,343 L189,343 L192,345 L215,345 L218,343 L229,343 L232,341 L239,341 L240,339 L247,339 L248,337 L257,335 L258,333 L263,333 L264,331 L267,331 L268,329 L271,329 L272,327 L275,327 L276,325 L281,323 L282,321 L285,321 L288,317 L290,317 L296,311 L303,307 L313,297 L317,290 L323,285 L323,282 L327,279 L327,276 L331,273 L331,270 L333,269 L333,266 L335,265 L335,262 L337,261 L337,258 L339,257 L339,254 L341,253 L341,248 L343,247 L343,244 L345,243 L345,236 L347,235 L347,230 L349,227 L349,220 L351,217 L351,172 L349,171 L349,164 L347,163 L347,156 L345,155 L345,148 L343,147 L343,144 L341,143 L341,138 L339,137 L339,134 L337,133 L337,130 L335,129 L335,126 L333,125 L333,122 L331,121 L331,118 L327,115 L327,112 L321,107 L321,104 L313,97 L313,94 L303,84 L300,84 L293,76 L290,76 L287,72 L284,72 L281,68 L278,68 L275,64 L274,66 L273,64 L270,64 L269,62 L266,62 L265,60 L262,60 L261,58 L258,58 L257,56 L252,56 L251,54 L246,54 L245,52 L240,52 L239,50 L230,50 L229,48 L212,48 L211,46 Z" fill="#1D4ED8"/>
+  <path class="element d" fill-rule="evenodd" d="M559,84 L552,84 L551,82 L530,82 L529,84 L518,84 L517,86 L508,86 L507,88 L496,88 L495,90 L486,90 L485,92 L478,92 L478,95 L480,96 L480,105 L482,106 L482,117 L484,118 L484,127 L486,128 L486,137 L488,138 L488,147 L490,148 L490,159 L492,160 L492,169 L494,170 L494,179 L496,180 L496,191 L498,192 L498,201 L500,202 L500,211 L502,212 L502,221 L504,222 L504,233 L506,234 L506,243 L508,244 L508,253 L510,255 L513,255 L514,253 L525,253 L526,251 L535,251 L536,249 L545,249 L546,247 L555,247 L556,245 L561,245 L562,243 L569,243 L570,241 L573,241 L574,239 L580,237 L584,233 L589,231 L599,221 L607,207 L607,204 L609,203 L609,198 L611,197 L611,188 L613,187 L613,164 L611,163 L611,152 L609,151 L609,142 L607,141 L607,134 L605,133 L605,128 L603,127 L603,124 L601,123 L599,116 L595,113 L595,110 L591,107 L591,104 L585,98 L582,98 L577,92 L574,92 L573,90 L570,90 L569,88 L566,88 L565,86 L560,86 Z M547,99 L548,101 L559,103 L560,105 L563,105 L566,109 L569,109 L574,114 L574,117 L580,122 L580,125 L582,126 L582,129 L584,130 L584,133 L586,134 L586,139 L588,140 L588,147 L590,148 L590,157 L592,158 L592,171 L594,172 L594,185 L592,188 L592,195 L590,196 L590,199 L588,200 L586,207 L582,210 L582,213 L575,220 L572,220 L569,224 L566,224 L565,226 L560,226 L559,228 L554,228 L553,230 L548,230 L547,232 L540,232 L538,234 L526,234 L525,226 L523,225 L523,214 L521,213 L521,204 L519,203 L519,194 L517,193 L517,184 L515,183 L515,172 L513,171 L513,162 L511,161 L511,152 L509,151 L509,140 L507,139 L507,130 L505,129 L505,120 L503,119 L503,110 L501,109 L501,106 L507,105 L508,103 L519,103 L520,101 L531,101 L532,99 Z"/>
+  <path class="element square" fill="#4D75F8" d="M621,400 L613,396 L596,396 L595,398 L582,400 L569,406 L548,410 L541,414 L534,414 L521,420 L506,422 L493,428 L472,432 L465,436 L458,436 L445,442 L438,442 L437,444 L428,446 L422,452 L418,460 L418,477 L420,478 L422,491 L426,498 L426,505 L430,512 L430,519 L434,526 L434,533 L436,534 L444,567 L448,574 L448,581 L452,588 L452,595 L456,602 L462,629 L464,630 L468,645 L476,653 L488,656 L499,655 L500,653 L506,653 L514,649 L527,647 L528,645 L541,643 L542,641 L555,639 L563,635 L569,635 L576,631 L583,631 L590,627 L596,627 L604,623 L631,617 L638,613 L659,609 L673,599 L677,591 L675,568 L673,568 L673,562 L669,555 L669,548 L665,541 L665,534 L661,527 L661,520 L657,513 L653,492 L647,479 L647,472 L643,465 L643,458 L639,451 L639,444 L635,437 L631,416 L629,415 L629,410 Z"/>
+  <path class="element p" fill-rule="evenodd" d="M149,498 L142,498 L141,496 L122,496 L121,498 L112,498 L111,500 L104,500 L103,502 L96,502 L95,504 L88,504 L87,506 L80,506 L79,508 L72,508 L71,510 L64,510 L63,512 L56,512 L54,514 L54,517 L56,518 L56,525 L58,526 L58,533 L60,534 L60,543 L62,544 L62,551 L64,552 L64,559 L66,560 L66,567 L68,568 L68,575 L70,576 L70,583 L72,584 L72,591 L74,592 L74,599 L76,600 L76,607 L78,608 L78,615 L80,616 L80,623 L82,624 L82,631 L84,632 L84,639 L86,640 L86,647 L88,648 L88,655 L90,656 L90,663 L92,664 L92,671 L94,673 L97,673 L98,671 L105,671 L106,669 L112,669 L113,667 L111,665 L111,658 L109,657 L109,648 L107,647 L107,640 L105,639 L105,632 L103,631 L103,624 L101,623 L101,616 L99,615 L99,608 L97,606 L103,605 L104,603 L111,603 L112,601 L119,601 L120,599 L127,599 L128,597 L133,597 L134,595 L141,595 L142,593 L147,593 L148,591 L153,591 L154,589 L157,589 L160,585 L163,585 L175,573 L175,570 L177,569 L177,566 L179,565 L179,562 L181,561 L181,536 L179,535 L179,528 L177,527 L175,520 L171,517 L171,514 L161,504 L158,504 L157,502 L154,502 L153,500 L150,500 Z M153,523 L154,527 L158,530 L158,535 L160,536 L160,543 L162,544 L162,555 L160,556 L160,561 L156,564 L156,567 L153,570 L150,570 L147,574 L140,576 L139,578 L134,578 L133,580 L126,580 L125,582 L118,582 L117,584 L110,584 L109,586 L102,586 L101,588 L94,588 L93,584 L91,583 L91,576 L89,575 L89,568 L87,567 L87,560 L85,559 L85,552 L83,551 L83,544 L81,543 L81,536 L79,535 L79,528 L77,526 L81,525 L82,523 L89,523 L90,521 L97,521 L98,519 L105,519 L106,517 L113,517 L114,515 L123,515 L124,513 L133,513 L134,515 L141,515 L142,517 L145,517 L150,523 Z"/>
+</svg>
+</body>
+</html>
