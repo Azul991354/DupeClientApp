@@ -23,7 +23,7 @@ DupeClient is developed using Sketchware Pro, with custom Java and XML code.
 
 The project is designed for Android devices and is currently under development.
 
-Developer
+#### Developer
 
 Azul991354
 
