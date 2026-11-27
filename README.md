@@ -30,14 +30,14 @@ Azul991354
 - Creator and developer of DupeClient
 - Leader of AstralKings
 
-Developer's Statement
+###$ Developer's Statement
 
 > «This was made in Sketchware Pro, and surprisingly it works.»
 >
 > — Azul991354
 
 ## Get latest version of DupeClient
-Get DupeClient here (wait please im going to get the direct download link)
+Get DupeClient _**[here](https://github.com/Azul991354/DupeClientApp/releases/download/0.0.1/DupeClient_v0.0.1_armUniversal.apk)**_ (APK File)
 
 ## Disclaimer
 
