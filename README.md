@@ -38,6 +38,8 @@ Developer's Statement
 
 ## Disclaimer
 
+_**Thank you,**_ SketchX for providing Material3 and publishing this project in Github.
+
 _**DupeClient**_ is an independent project and is not affiliated with or endorsed by _Mojang Studios_ or _Microsoft._
 
-Minecraft is a trademark of Microsoft Corporation. All rights to **Minecraft** belong to their respective owners.
+Minecraft is a trademark of Microsoft Corporation. All rights to _**Minecraft**_ belong to their respective owners.
